@@ -2,10 +2,6 @@
 
 Colección personal de apuntes técnicos y análisis de causa raíz resolviendo escenarios de [SadServers](https://sadservers.com/).
 
-## Estructura
-
-Todos los apuntes individuales se encuentran en la carpeta [`docs/`](docs/).
-
 ## Enfoque
 
 Cada archivo documenta el proceso de diagnóstico más allá de la solución puntual:
